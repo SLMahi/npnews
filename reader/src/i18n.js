@@ -1,0 +1,46 @@
+// All interface text. Default language is Nepali (ne); English is available from the header.
+export const STR = {
+  ne: {
+    home: 'गृहपृष्ठ', latest: 'नयाँ समाचार', mostRead: 'सबैभन्दा धेरै पढिएको', featured: 'मुख्य समाचार',
+    justIn: 'ताजा खबर', sections: 'विविध खण्डहरू', share: 'साझा गर्नुहोस्', copyLink: 'लिङ्क कपी',
+    copied: 'कपी भयो!', instagramHint: 'लिङ्क कपी भयो — Instagram मा पेस्ट गर्नुहोस्', rss: 'RSS',
+    minRead: 'मिनेट पढ्ने', prev: 'अघिल्लो लेख', next: 'अर्को लेख', by: 'लेखक',
+    comments: 'टिप्पणीहरू', noComments: 'अहिलेसम्म कुनै टिप्पणी छैन।', leaveComment: 'टिप्पणी लेख्नुहोस्',
+    name: 'तपाईंको नाम', message: 'तपाईंको टिप्पणी', submitComment: 'पेश गर्नुहोस्',
+    commentSent: 'धन्यवाद! तपाईंको टिप्पणी स्वीकृतिपछि देखिनेछ।', subscribe: 'सदस्यता लिनुहोस्',
+    subscribed: 'सदस्यताका लागि धन्यवाद!', emailPh: 'इमेल ठेगाना', email: 'इमेल',
+    footerAbout: 'तपाईंको विश्वसनीय समाचार स्रोत। नेपाल र विश्वका ताजा घटनाहरू, विश्लेषण र विचार, एउटै ठाउँमा।',
+    quickLinks: 'छिटो लिङ्कहरू', aboutCompany: 'हाम्रोबारे', contact: 'सम्पर्क', advertise: 'विज्ञापन',
+    privacy: 'गोपनीयता नीति', submitTip: 'समाचार पठाउनुहोस्', rights: 'सर्वाधिकार सुरक्षित।',
+    loading: 'लोड हुँदैछ...', noArticles: 'कुनै समाचार भेटिएन।', searchResults: 'खोज परिणाम',
+    searchPh: 'खोज्नुहोस्...', langBtn: 'English', dark: 'डार्क मोड', light: 'लाइट मोड', ad: 'विज्ञापन',
+    newsletterText: 'नयाँ लेख र विशेष अपडेटहरू सिधै इमेलमा प्राप्त गर्नुहोस्।', moreStories: 'थप समाचार',
+    copyNotice: 'यो सामग्री प्रतिलिपि गर्न अनुमति छैन।', prevPage: 'अघिल्लो', nextPage: 'अर्को', page: 'पृष्ठ',
+    companyInfo: 'कम्पनी विवरण', regNo: 'दर्ता नम्बर', registeredWith: 'दर्ता कार्यालय', regDate: 'दर्ता मिति',
+    panNo: 'PAN नम्बर', addrLbl: 'ठेगाना', phoneLbl: 'फोन', emailLbl: 'इमेल', webLbl: 'वेबसाइट', editorial: 'सम्पादक मण्डल',
+  },
+  en: {
+    home: 'Home', latest: 'Latest', mostRead: 'Most Read', featured: 'Featured Stories',
+    justIn: 'Just In', sections: 'More Sections', share: 'Share', copyLink: 'Copy link',
+    copied: 'Copied!', instagramHint: 'Link copied — paste it in Instagram', rss: 'RSS',
+    minRead: 'min read', prev: 'Previous article', next: 'Next article', by: 'By',
+    comments: 'Comments', noComments: 'No comments yet.', leaveComment: 'Leave a comment',
+    name: 'Your name', message: 'Your comment', submitComment: 'Submit',
+    commentSent: 'Thank you! Your comment will appear after approval.', subscribe: 'Subscribe',
+    subscribed: 'Thanks for subscribing!', emailPh: 'Your email address', email: 'Email',
+    footerAbout: 'Your trusted news source. Nepal and world news, analysis and opinion in one place.',
+    quickLinks: 'Quick Links', aboutCompany: 'About Company', contact: 'Contact Us', advertise: 'Advertise with us',
+    privacy: 'Privacy Policy', submitTip: 'Submit a Tip', rights: 'All rights reserved.',
+    loading: 'Loading...', noArticles: 'No stories found.', searchResults: 'Search results',
+    searchPh: 'Search...', langBtn: 'नेपाली', dark: 'Dark mode', light: 'Light mode', ad: 'Advertisement',
+    newsletterText: 'Get new articles and special updates delivered to your inbox.', moreStories: 'More stories',
+    copyNotice: 'Copying this content is not permitted.', prevPage: 'Previous', nextPage: 'Next', page: 'Page',
+    companyInfo: 'Company details', regNo: 'Registration No.', registeredWith: 'Registered with', regDate: 'Registration date',
+    panNo: 'PAN No.', addrLbl: 'Address', phoneLbl: 'Phone', emailLbl: 'Email', webLbl: 'Website', editorial: 'Editorial board',
+  },
+};
+
+export const CAT = {
+  ne: { business: 'व्यापार', politics: 'राजनीति', world: 'विश्व', technology: 'प्रविधि', health: 'स्वास्थ्य', sports: 'खेलकुद', entertainment: 'मनोरञ्जन', opinion: 'विचार' },
+  en: { business: 'Business', politics: 'Politics', world: 'World', technology: 'Technology', health: 'Health', sports: 'Sports', entertainment: 'Entertainment', opinion: 'Opinion' },
+};
