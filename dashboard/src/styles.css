@@ -1,0 +1,85 @@
+/* Dashboard uses the same palette as the reader site: light red and light blue. */
+:root {
+  --red: #f4a1a1; --red-ink: #b23a48; --blue: #a8d8ea; --blue-ink: #2d6a85;
+  --on-color: #2a2622; --bg: #fbf6ec; --surface: #fffdf8; --text: #2a2622;
+  --muted: #6b6258; --line: #e6dccb;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Mukta', system-ui, sans-serif; font-size: 16px; }
+button, input, select, textarea { font: inherit; }
+h2 { margin: 0 0 14px; font-size: 1.4rem; }
+.notice { text-align: center; padding: 60px; color: var(--muted); }
+.muted { color: var(--muted); }
+.err, .msg { color: var(--red-ink); font-weight: 700; margin: 8px 0; }
+
+/* Login */
+.login-wrap { min-height: 100vh; display: grid; place-items: center; background: linear-gradient(135deg, var(--red), var(--blue)); padding: 20px; }
+.login-card { background: var(--surface); padding: 34px; border-radius: 14px; width: min(400px, 100%); box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15); }
+.login-card h1 { margin: 0 0 4px; color: var(--text); }
+.login-card form { display: grid; gap: 12px; margin-top: 18px; }
+.login-card label, .editor label { display: grid; gap: 5px; font-weight: 700; font-size: 0.95rem; }
+
+/* Dashboard shell */
+.dash-top { background: var(--red); color: var(--on-color); display: flex; justify-content: space-between; align-items: center; padding: 12px 24px; flex-wrap: wrap; gap: 10px; }
+.logo { font-weight: 800; font-size: 1.25rem; display: flex; align-items: center; gap: 8px; }
+.logo small { font-weight: 700; opacity: 0.75; font-size: 0.85rem; margin-left: 4px; }
+.logo-bars { display: inline-block; width: 22px; height: 18px; background: repeating-linear-gradient(100deg, var(--on-color) 0 5px, transparent 5px 9px, var(--blue) 9px 14px, transparent 14px 18px); }
+.who { display: flex; gap: 12px; align-items: center; font-weight: 700; }
+.tabs { display: flex; gap: 6px; padding: 10px 24px 0; background: var(--surface); border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+.tabs button { background: none; border: 0; padding: 10px 16px; cursor: pointer; font-weight: 700; color: var(--muted); border-bottom: 3px solid transparent; }
+.tabs button.on { color: var(--red-ink); border-bottom-color: var(--red); }
+.tabs button:hover { color: var(--blue-ink); }
+.dash-main { padding: 24px; max-width: 1280px; margin: 0 auto; }
+section { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 22px; margin-bottom: 20px; }
+
+/* Controls */
+.btn, .ghost, .actions button, .who button { cursor: pointer; }
+.btn { background: var(--red); color: var(--on-color); border: 0; border-radius: 8px; padding: 10px 18px; font-weight: 800; }
+.btn:hover { background: var(--blue); }
+.btn:disabled { opacity: 0.6; cursor: default; }
+.ghost { background: transparent; border: 1px solid var(--line); border-radius: 8px; padding: 9px 14px; color: var(--text); }
+.ghost:hover { border-color: var(--blue); }
+.who button { background: #fff; color: var(--on-color); border: 0; border-radius: 6px; padding: 5px 12px; font-weight: 800; }
+.who button:hover { background: var(--blue); }
+input, select, textarea { padding: 9px 11px; border: 1px solid var(--line); border-radius: 8px; background: #fff; color: var(--text); width: 100%; }
+input:focus, select:focus, textarea:focus { outline: 2px solid var(--blue); border-color: var(--blue); }
+textarea { resize: vertical; }
+input[type="checkbox"] { width: auto; }
+.row-between { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+.row-between h2 { margin: 0; }
+.grid-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; align-items: center; }
+.grid-form .btn { justify-self: start; }
+
+/* Tables */
+.tbl { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.tbl th, .tbl td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.tbl th { color: var(--muted); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.4px; }
+.actions { display: flex; gap: 6px; flex-wrap: wrap; }
+.actions button, .actions a { border: 1px solid var(--line); background: #fff; border-radius: 6px; padding: 5px 10px; font-size: 0.88rem; color: var(--text); text-decoration: none; }
+.actions button:hover, .actions a:hover { border-color: var(--blue); background: var(--blue); }
+.actions .danger, .danger { color: var(--red-ink); border-color: var(--red); }
+.actions .danger:hover, .danger:hover { background: var(--red); color: var(--on-color); }
+.badge { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 0.8rem; font-weight: 700; background: #eee; }
+.badge.published, .badge.approved, .badge.live { background: var(--blue); color: var(--on-color); }
+.badge.draft, .badge.pending { background: var(--red); color: var(--on-color); }
+.badge.off { background: #eee; color: #666; }
+
+/* Article editor */
+.editor { display: grid; gap: 14px; }
+.editor .two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.editor fieldset { border: 1px solid var(--line); border-radius: 10px; padding: 14px; display: grid; gap: 10px; }
+.editor legend { font-weight: 800; padding: 0 6px; color: var(--red-ink); }
+.editor .checks { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
+.editor .checks label { display: flex; gap: 6px; align-items: center; font-weight: 700; }
+.preview { max-height: 180px; border-radius: 8px; object-fit: cover; width: auto; max-width: 100%; }
+.subimg { display: grid; grid-template-columns: 110px 1fr 1fr 170px auto; gap: 10px; align-items: center; border-bottom: 1px dashed var(--line); padding-bottom: 10px; }
+.subimg .thumb { width: 110px; height: 70px; object-fit: cover; border-radius: 6px; }
+.subimg label { display: flex; gap: 6px; align-items: center; font-size: 0.85rem; }
+.subimg label input { width: 70px; }
+.ad-thumb { width: 160px; border-radius: 6px; }
+@media (max-width: 800px) {
+  .editor .two, .subimg { grid-template-columns: 1fr; }
+  .dash-main { padding: 14px; }
+}
+
+.dash-logo { height: 36px; width: auto; object-fit: contain; }
